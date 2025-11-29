@@ -1,0 +1,54 @@
+# Environment variables (keep .env.example as template)
+.env
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+log/
+*.log
+
+# Deployment files and scripts
+*.ps1
+*.py
+*.zip
+*.txt
+DEPLOYMENT*.md
+PROJECT_SUMMARY.md
+QUICKSTART.md
+COMMANDS.md
+!RAILWAY_DEPLOY.md
+!RAILWAY_CHECKLIST.md
+!DEPLOY_RAILWAY.md
+
+# Test files with potential secrets
+# Keep test-local.js and test-demo.js
+quiz-monitor.js
+quiz-server.js
+
+# AWS Elastic Beanstalk
+.elasticbeanstalk/
+.ebextensions/
+
+# Railway (keep config files)
+# railway.json, nixpacks.toml, Procfile should be tracked
+
+# Docker
+# .dockerignore should be tracked
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Test results
+playwright-report/
+test-results/

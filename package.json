@@ -1,0 +1,50 @@
+{
+  "name": "llm-quiz-solver",
+  "version": "2.0.0",
+  "description": "Intelligent automated quiz-solving agent using multi-LLM architecture",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node test-local.js",
+    "test:demo": "node test-demo.js",
+    "test:endpoints": "node test-local.js",
+    "test:all": "node test-local.js && node test-demo.js"
+  },
+  "keywords": [
+    "llm",
+    "quiz",
+    "playwright",
+    "groq",
+    "openai",
+    "claude",
+    "automation",
+    "ai-agent"
+  ],
+  "author": "23f2003700@ds.study.iitm.ac.in",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "form-data": "^4.0.0",
+    "groq-sdk": "^0.34.0",
+    "node-fetch": "^2.7.0",
+    "openai": "^4.40.0",
+    "papaparse": "^5.4.1",
+    "pdf-parse": "^1.1.1",
+    "playwright": "1.56.1",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/23f2003700/Project-2-TDS.git"
+  }
+}

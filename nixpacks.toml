@@ -1,0 +1,16 @@
+# Nixpacks configuration for Railway deployment
+# Alternative to Docker - Railway's native build system
+
+[phases.setup]
+nixPkgs = ['nodejs-22_x', 'chromium', 'nss', 'freetype', 'harfbuzz', 'ca-certificates', 'ttf-freefont']
+
+[phases.install]
+cmds = ['npm ci --omit=dev']
+
+[start]
+cmd = 'npm start'
+
+[variables]
+NODE_ENV = 'production'
+PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = '1'
+PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH = '/nix/store/*-chromium-*/bin/chromium'
